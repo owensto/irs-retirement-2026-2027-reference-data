@@ -1,0 +1,62 @@
+[
+  {
+    "tax_year": "2026",
+    "account_type": "401k_403b_457b_employee",
+    "base_limit_usd": "24500",
+    "catchup_age_50_plus_usd": "8000",
+    "super_catchup_age_60_63_usd": "11250",
+    "total_age_50_59_usd": "32500",
+    "total_age_60_63_usd": "35750",
+    "primary_source": "IRS Notice 2025-67"
+  },
+  {
+    "tax_year": "2027",
+    "account_type": "401k_403b_457b_employee",
+    "base_limit_usd": "25500",
+    "catchup_age_50_plus_usd": "8000",
+    "super_catchup_age_60_63_usd": "11250",
+    "total_age_50_59_usd": "33500",
+    "total_age_60_63_usd": "36750",
+    "primary_source": "IRS Rev. Proc. 2026-35 / COLA"
+  },
+  {
+    "tax_year": "2026",
+    "account_type": "ira_traditional_roth",
+    "base_limit_usd": "7500",
+    "catchup_age_50_plus_usd": "1100",
+    "super_catchup_age_60_63_usd": "1100",
+    "total_age_50_59_usd": "8600",
+    "total_age_60_63_usd": "8600",
+    "primary_source": "IRS Notice 2025-67"
+  },
+  {
+    "tax_year": "2027",
+    "account_type": "ira_traditional_roth",
+    "base_limit_usd": "7500",
+    "catchup_age_50_plus_usd": "1100",
+    "super_catchup_age_60_63_usd": "1100",
+    "total_age_50_59_usd": "8600",
+    "total_age_60_63_usd": "8600",
+    "primary_source": "IRS COLA Schedule"
+  },
+  {
+    "tax_year": "2026",
+    "account_type": "hsa_self_only",
+    "base_limit_usd": "4400",
+    "catchup_age_50_plus_usd": "1000",
+    "super_catchup_age_60_63_usd": "1000",
+    "total_age_50_59_usd": "5400",
+    "total_age_60_63_usd": "5400",
+    "primary_source": "IRS Rev. Proc. 2025-19"
+  },
+  {
+    "tax_year": "2026",
+    "account_type": "hsa_family",
+    "base_limit_usd": "8750",
+    "catchup_age_50_plus_usd": "1000",
+    "super_catchup_age_60_63_usd": "1000",
+    "total_age_50_59_usd": "9750",
+    "total_age_60_63_usd": "9750",
+    "primary_source": "IRS Rev. Proc. 2025-19"
+  }
+]

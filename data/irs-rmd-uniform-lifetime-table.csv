@@ -1,0 +1,13 @@
+age,distribution_period_years,implied_first_year_withdrawal_pct,source
+73,26.5,3.77,IRS Pub 590-B Table III
+74,25.5,3.92,IRS Pub 590-B Table III
+75,24.6,4.07,IRS Pub 590-B Table III
+76,23.7,4.22,IRS Pub 590-B Table III
+77,22.9,4.37,IRS Pub 590-B Table III
+78,22.0,4.55,IRS Pub 590-B Table III
+79,21.1,4.74,IRS Pub 590-B Table III
+80,20.2,4.95,IRS Pub 590-B Table III
+85,16.0,6.25,IRS Pub 590-B Table III
+90,12.2,8.20,IRS Pub 590-B Table III
+95,8.9,11.24,IRS Pub 590-B Table III
+100,6.4,15.63,IRS Pub 590-B Table III

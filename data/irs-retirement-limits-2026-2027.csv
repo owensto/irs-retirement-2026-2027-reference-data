@@ -1,0 +1,7 @@
+tax_year,account_type,base_limit_usd,catchup_age_50_plus_usd,super_catchup_age_60_63_usd,total_age_50_59_usd,total_age_60_63_usd,primary_source
+2026,401k_403b_457b_employee,24500,8000,11250,32500,35750,IRS Notice 2025-67
+2027,401k_403b_457b_employee,25500,8000,11250,33500,36750,IRS Rev. Proc. 2026-35 / COLA
+2026,ira_traditional_roth,7500,1100,1100,8600,8600,IRS Notice 2025-67
+2027,ira_traditional_roth,7500,1100,1100,8600,8600,IRS COLA Schedule
+2026,hsa_self_only,4400,1000,1000,5400,5400,IRS Rev. Proc. 2025-19
+2026,hsa_family,8750,1000,1000,9750,9750,IRS Rev. Proc. 2025-19
