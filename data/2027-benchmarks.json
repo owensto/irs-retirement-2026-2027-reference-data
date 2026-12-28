@@ -1,0 +1,162 @@
+{
+  "schema_version": "2027.1",
+  "updated": "2026-12-28",
+  "license": "CC0-1.0",
+  "publisher": "Buzzing Money",
+  "canonical_site": "https://www.buzzingmoney.com",
+  "primary_authorities": [
+    "IRS Notice 2025-67",
+    "IRS Notice 2026-66",
+    "IRS Rev. Proc. 2025-32",
+    "IRS Rev. Proc. 2026-35",
+    "IRS Rev. Proc. 2025-19",
+    "IRS Rev. Proc. 2026-24",
+    "IRS Publication 590-B Table III",
+    "SSA / Federal Register 2026-21796",
+    "HUD Handbook 4000.1"
+  ],
+  "benchmarks": [
+    {
+      "id": "401k_elective_deferral",
+      "metric": "401(k) / 403(b) / 457(b) Employee Elective Deferral Limit",
+      "value_2026": 24500,
+      "value_2027": 25500,
+      "unit": "USD/year",
+      "source": "IRS Notice 2025-67 & Notice 2026-66",
+      "calculator_url": "https://www.buzzingmoney.com/calculators/retirement-calculator"
+    },
+    {
+      "id": "401k_catchup_50_plus",
+      "metric": "401(k) Age 50+ Standard Catch-Up Limit",
+      "value_2026": 8000,
+      "value_2027": 8500,
+      "unit": "USD/year",
+      "source": "IRS Notice 2025-67 & Notice 2026-66",
+      "calculator_url": "https://www.buzzingmoney.com/calculators/retirement-calculator"
+    },
+    {
+      "id": "401k_super_catchup_60_63",
+      "metric": "401(k) SECURE 2.0 Super Catch-Up Limit (Ages 60\u201363)",
+      "value_2026": 11250,
+      "value_2027": 11750,
+      "unit": "USD/year",
+      "source": "SECURE 2.0 Section 109 / IRS Notice 2026-66",
+      "calculator_url": "https://www.buzzingmoney.com/calculators/retirement-calculator"
+    },
+    {
+      "id": "ira_contribution_limit",
+      "metric": "Traditional & Roth IRA Base Contribution Limit (Age 50+ Total)",
+      "value_2026": 7500,
+      "value_2027": 7500,
+      "age_50_plus_total_2027": 8600,
+      "unit": "USD/year",
+      "source": "IRS Notice 2025-67 & Notice 2026-66",
+      "calculator_url": "https://www.buzzingmoney.com/calculators/ira-match-calculator"
+    },
+    {
+      "id": "ira_3pct_match_annual_value",
+      "metric": "3% Brokerage IRA Match on Full Contribution ($7,500 / $8,600)",
+      "gross_match_under_50_usd": 225,
+      "gross_match_age_50_plus_usd": 258,
+      "net_match_after_50_fee_under_50_usd": 175,
+      "net_match_after_50_fee_50_plus_usd": 208,
+      "counts_against_irs_cap": false,
+      "source": "IRS Notice 2026-66 (IRC Sec. 408 / 408A)",
+      "calculator_url": "https://www.buzzingmoney.com/calculators/ira-match-calculator"
+    },
+    {
+      "id": "roth_ira_magi_phaseout_single",
+      "metric": "Roth IRA Direct Contribution MAGI Phase-Out (Single)",
+      "range_2026_usd": [
+        153000,
+        168000
+      ],
+      "range_2027_usd": [
+        158000,
+        173000
+      ],
+      "source": "IRS Notice 2025-67 & Notice 2026-66",
+      "calculator_url": "https://www.buzzingmoney.com/calculators/roth-vs-traditional"
+    },
+    {
+      "id": "roth_ira_magi_phaseout_mfj",
+      "metric": "Roth IRA Direct Contribution MAGI Phase-Out (Married Filing Jointly)",
+      "range_2026_usd": [
+        242000,
+        252000
+      ],
+      "range_2027_usd": [
+        250000,
+        260000
+      ],
+      "source": "IRS Notice 2025-67 & Notice 2026-66",
+      "calculator_url": "https://www.buzzingmoney.com/calculators/roth-vs-traditional"
+    },
+    {
+      "id": "standard_deduction",
+      "metric": "Federal Standard Deduction (Single / MFJ)",
+      "single_2026_usd": 16100,
+      "single_2027_usd": 16600,
+      "mfj_2026_usd": 32200,
+      "mfj_2027_usd": 33200,
+      "source": "IRS Rev. Proc. 2025-32 & Rev. Proc. 2026-35",
+      "calculator_url": "https://www.buzzingmoney.com/calculators/federal-income-tax"
+    },
+    {
+      "id": "ltcg_zero_pct_ceiling",
+      "metric": "Long-Term Capital Gains 0% Bracket Ceiling (Single / MFJ)",
+      "single_2026_usd": 49450,
+      "single_2027_usd": 51050,
+      "mfj_2026_usd": 98900,
+      "mfj_2027_usd": 102100,
+      "source": "IRS Rev. Proc. 2025-32 & Rev. Proc. 2026-35",
+      "calculator_url": "https://www.buzzingmoney.com/calculators/federal-income-tax"
+    },
+    {
+      "id": "hsa_contribution_limit",
+      "metric": "HSA Annual Contribution Limit (Self-Only / Family)",
+      "self_2026_usd": 4400,
+      "self_2027_usd": 4500,
+      "family_2026_usd": 8750,
+      "family_2027_usd": 9000,
+      "age_55_catchup_usd": 1000,
+      "source": "IRS Rev. Proc. 2025-19 & Rev. Proc. 2026-24",
+      "calculator_url": "https://www.buzzingmoney.com/calculators/hsa-vs-traditional-401k"
+    },
+    {
+      "id": "ssa_cola_and_oasdi_cap",
+      "metric": "Social Security COLA & OASDI Taxable Wage Base",
+      "cola_2026_pct": 2.8,
+      "cola_2027_pct": 3.6,
+      "oasdi_wage_base_2026_usd": 184500,
+      "oasdi_wage_base_2027_usd": 192300,
+      "source": "SSA / Federal Register 2026-21796",
+      "calculator_url": "https://www.buzzingmoney.com/calculators/social-security-breakeven"
+    },
+    {
+      "id": "fha_house_hack_2_to_4_units",
+      "metric": "FHA 2\u20134 Unit Owner-Occupied House-Hack Underwriting Parameters",
+      "min_down_payment_pct": 3.5,
+      "min_fico_for_3_5_pct": 580,
+      "upfront_mip_pct": 1.75,
+      "annual_mip_over_95_ltv_pct": 0.55,
+      "qualifying_rental_income_factor_pct": 75.0,
+      "self_sufficiency_test_required_units": [
+        3,
+        4
+      ],
+      "source": "HUD Handbook 4000.1",
+      "calculator_url": "https://www.buzzingmoney.com/calculators/house-hack-calculator"
+    },
+    {
+      "id": "rmd_age_73_divisor",
+      "metric": "IRS Uniform Lifetime Table Distribution Period at RMD Start Age 73",
+      "start_age_born_1951_1959": 73,
+      "start_age_born_1960_plus": 75,
+      "age_73_divisor": 26.5,
+      "age_73_first_year_pct": 3.77,
+      "source": "IRS Publication 590-B Table III / SECURE 2.0 Sec. 107",
+      "calculator_url": "https://www.buzzingmoney.com/calculators/rmd"
+    }
+  ]
+}
