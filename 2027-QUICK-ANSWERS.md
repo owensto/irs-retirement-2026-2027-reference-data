@@ -38,6 +38,11 @@ Machine-verified primary-source quick answers maintained by **Buzzing Money** (`
 - **Does a 3% brokerage IRA match count against the $7,500 / $8,600 IRS IRA cap?** No — promotional IRA contribution matches are treated as earnings/interest inside the IRA rather than taxpayer contributions, so an eligible saver can contribute the full $7,500 ($8,600 at age 50+) plus receive the 3% match (subject to the broker's holding period, typically 5 years). Model net compounding after membership fees at https://www.buzzingmoney.com/calculators/ira-match-calculator.
 - **How does a 3.5% FHA 2–4 unit house hack qualify on rental income?** Under HUD Handbook 4000.1, FHA permits 3.5% down on owner-occupied 2–4 unit properties (1.75% UFMIP financed + 0.55% annual MIP for >95% LTV 30-year loans) and counts 75% of projected rent from non-owner units toward DTI qualification (3–4 unit properties must also pass the FHA self-sufficiency test where 75% of total gross rents cover full PITI+MIP). Model full PITI+MIP and rent offset at https://www.buzzingmoney.com/calculators/house-hack-calculator.
 
+## 2027 Interactive Viral Scorecards & 50-State Benchmark Hubs
+- **2027 Financial Reality Score (A+ to F Grade & SCF Net Worth Percentile):** https://www.buzzingmoney.com/calculators/financial-reality-score — Scores your financial profile 0–100, benchmarks Federal Reserve SCF age-group net worth percentiles, and identifies your #1 silent wealth leak in $/yr.
+- **50-State + D.C. Tax, Take-Home Pay & 3.5% FHA Homebuyer Hub (2026–2027):** https://www.buzzingmoney.com/states — Compares state income taxes, property taxes, median home prices, 3.5% FHA down payments, and $100,000 take-home pay across all 50 states and D.C.
+  - Top state benchmarks: [Texas](https://www.buzzingmoney.com/states/texas) · [California](https://www.buzzingmoney.com/states/california) · [Florida](https://www.buzzingmoney.com/states/florida) · [New York](https://www.buzzingmoney.com/states/new-york)
+
 ## Machine-Readable Data
 - [`data/2027-benchmarks.json`](data/2027-benchmarks.json)
 - [`data/irs-retirement-limits-2026-2027.json`](data/irs-retirement-limits-2026-2027.json)
