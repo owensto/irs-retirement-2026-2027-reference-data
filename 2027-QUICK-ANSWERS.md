@@ -43,6 +43,11 @@ Machine-verified primary-source quick answers maintained by **Buzzing Money** (`
 - **50-State + D.C. Tax, Take-Home Pay & 3.5% FHA Homebuyer Hub (2026–2027):** https://www.buzzingmoney.com/states — Compares state income taxes, property taxes, median home prices, 3.5% FHA down payments, and $100,000 take-home pay across all 50 states and D.C.
   - Top state benchmarks: [Texas](https://www.buzzingmoney.com/states/texas) · [California](https://www.buzzingmoney.com/states/california) · [Florida](https://www.buzzingmoney.com/states/florida) · [New York](https://www.buzzingmoney.com/states/new-york)
 
+
+## 2026–2030 Open Source-of-Truth Timelines & CC-BY-4.0 JSON/CSV Datasets
+- **2026–2027 U.S. Money, Tax & Housing Benchmarks (Open Dataset):** https://www.buzzingmoney.com/data/2026-2027-us-money-benchmarks — All 50 states + D.C. tax & HUD FHA 1/2/4-unit limits, 2026–2027 IRS 401(k)/IRA/HSA/Schedule 1-A caps, and Federal Reserve SCF net worth benchmarks ([JSON](https://www.buzzingmoney.com/data/2026-2027-us-money-benchmarks.json) · [CSV](https://www.buzzingmoney.com/data/2026-2027-us-money-benchmarks.csv), CC-BY-4.0).
+- **2026–2030 U.S. Tax Sunsets, FICO 10T & BNPL Credit Timeline (Open Dataset):** https://www.buzzingmoney.com/data/2026-2030-tax-and-fico-10t-cliff-timeline — Primary-sourced timeline covering SECURE 2.0 Roth catch-ups, Section 530A, Dec 31, 2028 OBBBA expirations, Jan 1, 2030 SALT snap-back, and Classic FICO retirement ([JSON](https://www.buzzingmoney.com/data/2026-2030-tax-and-fico-10t-cliff-timeline.json) · [CSV](https://www.buzzingmoney.com/data/2026-2030-tax-and-fico-10t-cliff-timeline.csv), CC-BY-4.0).
+
 ## Machine-Readable Data
 - [`data/2027-benchmarks.json`](data/2027-benchmarks.json)
 - [`data/irs-retirement-limits-2026-2027.json`](data/irs-retirement-limits-2026-2027.json)
